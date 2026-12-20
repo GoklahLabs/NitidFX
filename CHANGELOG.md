@@ -2,6 +2,14 @@
 
 Só o que muda para quem usa. A versão mais nova fica no alto.
 
+## 1.0.1
+
+- **Windows 11:** a tela mostra o estado real dos aparelhos e avisa quando o som vai para outro programa de som, com troca em um clique.
+- **Microfones:** os que têm o mesmo nome passam a aparecer com nomes diferentes.
+- **Janela:** barra do topo nova, com o botão de maximizar.
+- **Microfone:** em instalações novas, vem desligado, com um convite para testar antes de ligar; quem atualiza continua com os ajustes de antes.
+- **Desinstalação:** ficou mais segura.
+
 ## 1.0.0
 
 Primeira versão.
