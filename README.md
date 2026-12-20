@@ -2,15 +2,19 @@
 
 <h1 align="center">NitidFX</h1>
 
-<p align="center"><b>Som, voz e imagem nítidos.</b></p>
+<p align="center"><b>Ouça melhor. Fale melhor. Apareça melhor.</b></p>
 
 <p align="center"><a href="../../releases/latest"><b>Baixar para Windows</b></a> · <a href="https://goklahlabs.com.br">GoklahLabs</a> · <a href="CHANGELOG.md">Novidades</a> · <a href="#in-english">English</a></p>
 
 ![NitidFX](imagens/destaque.png)
 
-O som do computador baixo ou abafado, o barulho de fundo no microfone durante uma chamada e a câmera escura ou com a casa aparecendo atrás. O NitidFX cuida das três coisas num programa só, para o Windows inteiro: jogos, vídeos, músicas e chamadas.
+O NitidFX melhora o som, o microfone e a webcam do seu PC: volume até 400%, voz sem ruído de fundo e imagem nítida. Funciona em todos os programas.
 
 Gratuito, sem anúncios e sem conta. Tudo é feito no seu computador.
+
+**Hear better. Sound better. Look better.**
+
+NitidFX upgrades your PC's sound, mic and webcam: up to 400% volume, a voice free of background noise and a sharp image. Works in every app.
 
 ## O que ele faz
 
