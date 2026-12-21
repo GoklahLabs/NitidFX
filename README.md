@@ -36,7 +36,7 @@ NitidFX upgrades your PC's sound, mic and webcam: up to 400% volume, a voice fre
 
 ## Como começar
 
-1. Abra a página de [Lançamentos](../../releases/latest) e baixe o arquivo `NitidFX-<versão>-instalador.exe`.
+1. Abra a página de [Lançamentos](../../releases/latest) e baixe o arquivo `NitidFX-Setup-<versão>.exe`. (O arquivo `NitidFX-<versão>-instalador.exe` que aparece ao lado é o mesmo instalador, usado só pela atualização automática das versões antigas.)
 2. Dê dois cliques no arquivo. O Windows pode mostrar o aviso "O Windows protegeu o computador", porque o instalador ainda não tem certificado de assinatura. Clique em "Mais informações" e depois em "Executar assim mesmo".
 3. Escolha o idioma do instalador (português ou inglês) e aceite o pedido de administrador. O NitidFX abre sozinho ao terminar, no idioma escolhido.
 
@@ -99,7 +99,7 @@ Free, no ads and no account. Everything runs on your own computer.
 
 ### Getting started
 
-1. Open the [Releases](../../releases/latest) page and download the `NitidFX-<version>-instalador.exe` file.
+1. Open the [Releases](../../releases/latest) page and download the `NitidFX-Setup-<version>.exe` file. (The `NitidFX-<version>-instalador.exe` file next to it is the same installer, used only by the automatic update of older versions.)
 2. Double-click the file. Windows may show "Windows protected your PC", because the installer does not have a code-signing certificate yet. Click "More info" and then "Run anyway".
 3. Pick the installer language (Portuguese or English) and accept the administrator prompt. NitidFX opens on its own when it is done, in the language you picked.
 

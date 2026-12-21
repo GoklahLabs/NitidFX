@@ -2,6 +2,13 @@
 
 Só o que muda para quem usa. A versão mais nova fica no alto.
 
+## 1.0.4
+
+- **Correção:** sair do NitidFX não corta mais o som do PC.
+- **Som do Windows:** só reinicia quando você autoriza. Quando for preciso, o app mostra o aviso "Falta reiniciar o som do Windows", com "Reiniciar agora" e "Agora não".
+- **Atualização:** o NitidFX já funciona assim que a instalação termina, sem precisar clicar em nada.
+- **Instalador:** passa a se chamar `NitidFX-Setup-1.0.4.exe`.
+
 ## 1.0.2
 
 - **Correção:** o NitidFX agora entra sozinho nos aparelhos de som e nos microfones depois de instalar ou atualizar.
