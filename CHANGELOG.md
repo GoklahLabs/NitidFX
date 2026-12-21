@@ -2,6 +2,15 @@
 
 Só o que muda para quem usa. A versão mais nova fica no alto.
 
+## 1.1.0
+
+- **Janela grande:** com a janela maximizada, as telas ficam no meio e proporcionais, sem esticar até as bordas.
+- **Aparelho:** o nome inteiro do aparelho de som e do microfone aparece no alto da tela.
+- **Vídeo:** as miniaturas dos cenários cabem inteiras, e o painel da direita mostra tudo, sem cortar nenhuma linha.
+- **Em inglês:** o selo da IA na tela Vídeo diz "AI".
+- **Segurança:** o serviço do NitidFX ficou só com as permissões do Windows que usa, e a redução de ruído ganhou uma proteção a mais do Windows, com o som idêntico ao de antes.
+- **Instalador:** `NitidFX-Setup-1.1.0.exe`.
+
 ## 1.0.4
 
 - **Correção:** sair do NitidFX não corta mais o som do PC.
